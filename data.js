@@ -146,17 +146,21 @@ const TREKS = [
 ];
 
 const PHOTOS = [
-  { src: "assets/wallpaper.jpg", cap: "Above the Kangra valley, Dharamshala", album: "Treks" },
-  { src: "assets/hampta-day1.mp4", cap: "Hampta Pass, day 1", album: "Treks", video: true, poster: "assets/trek-hampta-valley.jpg" },
-  { src: "assets/trek-hampta-valley.jpg", cap: "Hampta Pass, 27 Jun 2026", album: "Treks" },
-  { src: "assets/trek-hampta-camp.jpg", cap: "Hampta Pass, resting at camp", album: "Treks" },
-  { src: "assets/trek-hampta.jpg", cap: "Hampta Pass, snow and crampons", album: "Treks" },
-  { src: "assets/trek-boulder.jpg", cap: "King of the boulder field", album: "Treks" },
-  { src: "assets/trek-triund.jpg", cap: "Laka Glacier trail, above the Kangra valley", album: "Treks" },
-  { src: "assets/avatar.png", cap: "Me, without a mountain", album: "Me" },
-  { src: "assets/cert-ctrlaltidea.png", cap: "Ctrl+Alt+Idea — 2nd position", album: "Wins" },
-  { src: "assets/cert-hackhatch.png", cap: "HackHatch finals — top 100", album: "Wins" },
-  { src: "assets/cert-brainwave.png", cap: "brAInwave 2.0 @ DTU", album: "Wins" },
+  { src: "assets/jiya-video.mp4", cap: "Happy Birthday Jiya ❤️ (Special Video)", album: "Us", video: true, poster: "assets/jiya-1.jpg" },
+  { src: "assets/jiya-1.jpg", cap: "My favorite place to be ❤️", album: "Us" },
+  { src: "assets/jiya-2.jpg", cap: "Us being cute", album: "Us" },
+  { src: "assets/jiya-3.jpg", cap: "Museum date with my favorite human", album: "Dates" },
+  { src: "assets/jiya-4.jpg", cap: "Silly bandanas & best laughs", album: "Silly" },
+  { src: "assets/jiya-5.jpg", cap: "Mirror selfie ❤️", album: "Dates" },
+  { src: "assets/jiya-6.jpg", cap: "Goofing around together", album: "Silly" },
+  { src: "assets/jiya-7.jpg", cap: "That smile I fall for every day", album: "Jiya" },
+  { src: "assets/jiya-8.jpg", cap: "Shopping & smiling", album: "Dates" },
+  { src: "assets/jiya-9.jpg", cap: "Handling my silliness like a pro", album: "Silly" },
+  { src: "assets/jiya-10.jpg", cap: "Metro rides with you", album: "Us" },
+  { src: "assets/jiya-11.jpg", cap: "Navratri queen ✨", album: "Jiya" },
+  { src: "assets/jiya-12.jpg", cap: "Under the fairy lights ✨", album: "Jiya" },
+  { src: "assets/jiya-13.jpg", cap: "That birthday glow ❤️", album: "Jiya" },
+  { src: "assets/jiya-14.jpg", cap: "You & me, always ❤️", album: "Us" },
 ];
 
 /* Your real X posts, shown with X's official embed (live counts, photos, X's own design).
