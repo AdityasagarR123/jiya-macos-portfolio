@@ -3,9 +3,9 @@
    ========================================================= */
 
 const PROFILE = {
-  name: "Aditya Sagar",
+  name: "Jiya's BF",
   short: "adi sagar",
-  email: "adisagar450@gmail.com",
+  email: "jiyajain2312@gmail.com",
   github: "AdityasagarR123",
   x: "sagar_adi45242",
   linkedin: "https://www.linkedin.com/in/aditya-sagar-1b35b2323/",
@@ -356,7 +356,7 @@ const LINKEDIN = {
   url: "https://www.linkedin.com/in/aditya-sagar-1b35b2323/",
   banner: "assets/li/banner.png",
   avatar: "assets/li/avatar.png",
-  name: "Aditya Sagar",
+  name: "Jiya's BF",
   headline: "EX - AI/ML Intern @DomAiyn Labs | Research Intern @DRDO | MERN stack | Machine Learning | DSA | C++ | Python | 1x Ideathon Win | CSE @MSIT'28",
   location: "Greater Delhi Area",
   connections: "500+",
