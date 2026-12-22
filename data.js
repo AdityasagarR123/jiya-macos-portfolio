@@ -9,7 +9,7 @@ const PROFILE = {
   github: "AdityasagarR123",
   x: "sagar_adi45242",
   linkedin: "https://www.linkedin.com/in/aditya-sagar-1b35b2323/",
-  resume: "assets/Aditya_Sagar_Resume.pdf",
+  resume: "assets/Happy_Birthday_Jiya.pdf",
   avatar: "assets/avatar.png",
   // Real profile pictures, loaded straight from each site.
   xAvatar: "https://pbs.twimg.com/profile_images/2097596242377469952/zw6gmwzm_400x400.jpg",
