@@ -3,7 +3,7 @@
    ========================================================= */
 
 const PROFILE = {
-  name: "Jiya's BF",
+  name: "Happy Birthday Jiya 🎂",
   short: "adi sagar",
   email: "jiyajain2312@gmail.com",
   github: "AdityasagarR123",
@@ -356,7 +356,7 @@ const LINKEDIN = {
   url: "https://www.linkedin.com/in/aditya-sagar-1b35b2323/",
   banner: "assets/li/banner.png",
   avatar: "assets/li/avatar.png",
-  name: "Jiya's BF",
+  name: "Happy Birthday Jiya 🎂",
   headline: "EX - AI/ML Intern @DomAiyn Labs | Research Intern @DRDO | MERN stack | Machine Learning | DSA | C++ | Python | 1x Ideathon Win | CSE @MSIT'28",
   location: "Greater Delhi Area",
   connections: "500+",
